@@ -1,0 +1,136 @@
+Config dosyasi ayristiriliyor: config.txt
+Sistem 60 saniye boyunca calisacak.
+
+Thread P1 waiting for Lock on A...
+Thread P1 has Lock A
+Producer P1 producing item 1 to buffer A
+Thread P1 released Lock A
+Thread P2 waiting for Lock on A...
+Thread P2 has Lock A
+Producer P2 producing item 1 to buffer A
+Thread P2 released Lock A
+Thread P3 waiting for Lock on B...
+Thread P3 has Lock B
+Producer P3 producing item 1 to buffer B
+Thread P3 released Lock B
+Thread P4 waiting for Lock on B...
+Thread P4 has Lock B
+Producer P4 producing item 1 to buffer B
+Thread P4 released Lock B
+Consumer-Producer C1 consuming item 1 from buffer A
+Consumer-Producer C1 producing item 101 to buffer B
+Consumer-Producer C2 consuming item 1 from buffer A
+Consumer-Producer C2 producing item 101 to buffer B
+Consumer-Producer C4 consuming item 1 from buffer B
+Consumer-Producer C4 producing item 101 to buffer A
+Consumer-Producer C5 consuming item 1 from buffer B
+Consumer-Producer C3 consuming item 101 from buffer A
+Consumer-Producer C3 producing item 201 to buffer B
+Consumer-Producer C5 producing item 101 to buffer A
+Thread P1 waiting for Lock on A...
+Thread P1 has Lock A
+Producer P1 producing item 2 to buffer A
+Thread P1 released Lock A
+Thread P2 waiting for Lock on A...
+Thread P2 has Lock A
+Producer P2 producing item 2 to buffer A
+Thread P2 released Lock A
+Thread P3 waiting for Lock on B...
+Thread P3 has Lock B
+Producer P3 producing item 2 to buffer B
+Thread P3 released Lock B
+Thread P4 waiting for Lock on B...
+Thread P4 has Lock B
+Producer P4 producing item 2 to buffer B
+Thread P4 released Lock B
+Consumer-Producer C1 consuming item 101 from buffer A
+Consumer-Producer C2 consuming item 2 from buffer A
+Consumer-Producer C3 consuming item 2 from buffer A
+Consumer-Producer C4 consuming item 101 from buffer B
+Consumer-Producer C3 producing item 102 to buffer B
+Consumer-Producer C5 consuming item 101 from buffer B
+Consumer-Producer C4 producing item 201 to buffer A
+Consumer-Producer C1 producing item 201 to buffer B
+Consumer-Producer C5 producing item 201 to buffer A
+Thread P1 waiting for Lock on A...
+Thread P1 has Lock A
+Producer P1 producing item 3 to buffer A
+Thread P1 released Lock A
+Thread P2 waiting for Lock on A...
+Thread P2 has Lock A
+Producer P2 producing item 3 to buffer A
+Thread P2 released Lock A
+Consumer-Producer C3 consuming item 201 from buffer A
+Consumer-Producer C1 consuming item 201 from buffer A
+Consumer-Producer C5 consuming item 201 from buffer B
+Consumer-Producer C5 producing item 301 to buffer A
+Consumer-Producer C4 consuming item 2 from buffer B
+Consumer-Producer C2 producing item 102 to buffer B
+Consumer-Producer C4 producing item 102 to buffer A
+Thread P3 waiting for Lock on B...
+Thread P3 has Lock B
+Producer P3 producing item 3 to buffer B
+Thread P3 released Lock B
+Thread P1 waiting for Lock on A...
+Thread P1 has Lock A
+Producer P1 producing item 4 to buffer A
+Thread P1 released Lock A
+Consumer-Producer C2 consuming item 3 from buffer A
+Consumer-Producer C5 consuming item 2 from buffer B
+Consumer-Producer C2 producing item 103 to buffer B
+Consumer-Producer C5 producing item 102 to buffer A
+Consumer-Producer C4 consuming item 102 from buffer B
+Thread P4 waiting for Lock on B...
+Thread P4 has Lock B
+Producer P4 producing item 3 to buffer B
+Thread P4 released Lock B
+Consumer-Producer C2 consuming item 3 from buffer A
+Consumer-Producer C5 consuming item 201 from buffer B
+Consumer-Producer C2 producing item 103 to buffer B
+Consumer-Producer C5 producing item 301 to buffer A
+Consumer-Producer C2 consuming item 301 from buffer A
+Consumer-Producer C5 consuming item 102 from buffer B
+Consumer-Producer C2 producing item 401 to buffer B
+Consumer-Producer C5 producing item 202 to buffer A
+Consumer-Producer C2 consuming item 102 from buffer A
+Consumer-Producer C5 consuming item 3 from buffer B
+Consumer-Producer C2 producing item 202 to buffer B
+Consumer-Producer C5 producing item 103 to buffer A
+Consumer-Producer C2 consuming item 4 from buffer A
+Consumer-Producer C5 consuming item 103 from buffer B
+Consumer-Producer C2 producing item 104 to buffer B
+Thread P2 waiting for Lock on A...
+Thread P2 has Lock A
+Producer P2 producing item 4 to buffer A
+Thread P2 released Lock A
+Consumer-Producer C2 consuming item 102 from buffer A
+Consumer-Producer C4 producing item 202 to buffer A
+Consumer-Producer C4 consuming item 3 from buffer B
+Consumer-Producer C1 producing item 301 to buffer B
+Consumer-Producer C1 consuming item 301 from buffer A
+Thread P1 waiting for Lock on A...
+Thread P1 has Lock A
+Producer P1 producing item 5 to buffer A
+Thread P1 released Lock A
+
+[MONITOR] Sistem Durumu Kontrol Ediliyor...
+[MONITOR] Buffer A Doluluk: 5/5 | Buffer B Doluluk: 5/5
+
+[MONITOR] Thread P1 ENGELlendi: A buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread P2 ENGELlendi: A buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread P3 ENGELlendi: B buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread P4 ENGELlendi: B buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread C1 ENGELlendi: B buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread C2 ENGELlendi: B buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread C3 ENGELlendi: B buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread C4 ENGELlendi: A buffer'inda yer bekliyor (Dolu).
+[MONITOR] Thread C5 ENGELlendi: A buffer'inda yer bekliyor (Dolu).
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!! DEADLOCK TESPIT EDILDI (KILITLENME) !!!
+!!! Tum thread'ler dairesel beklemede. !!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+--- Calisma suresi doldu (60 sn). Sistem kapatiliyor... ---
+Sistem basariyla sonlandirildi.
